@@ -13,13 +13,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AdyenPOSTEST",
-            url: "https://pos-mobile-test.cdn.adyen.com/adyen-pos-ios/3.23.0/Test/AdyenPOS.xcframework.zip",
-            checksum: "125e94be6fd8b995b818ddd79bc2f25f195047ebf73703f601c6809a1b4cb060"
+            url: "https://pos-mobile-test.cdn.adyen.com/adyen-pos-ios/3.24.0/Test/AdyenPOS.xcframework.zip",
+            checksum: "cd5b507a6bd2ad66ba029598051ef4e8c4d27459ccb6c20151e8790109205e5e"
         ),
         .binaryTarget(
             name: "ADYPOSTEST",
-            url: "https://pos-mobile-test.cdn.adyen.com/adyen-pos-ios/3.23.0/Test/ADYPOS.xcframework.zip",
-            checksum: "826dff67bb492818ab7a61c48f08bc75217c1ffbd4129c7d241989d90ad1ec0b"
+            url: "https://pos-mobile-test.cdn.adyen.com/adyen-pos-ios/3.24.0/Test/ADYPOS.xcframework.zip",
+            checksum: "804301926a23e500e9cac5138cd30687e55bd2d972427e6b4346b9ab12dac2e7"
         )
     ]
 )
